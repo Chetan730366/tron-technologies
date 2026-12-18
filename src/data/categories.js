@@ -1,3 +1,5 @@
+const publicImage = (fileName) => `${import.meta.env.BASE_URL}images/${fileName}`;
+
 export const categories = [
   {
     id: "bottle-steam-iron",
@@ -95,11 +97,11 @@ export const bottleSteamIronProducts = [
       ["SKU", "TRN-BSI-ES300L"],
     ],
     images: [
-      "/images/ES1-300L-STRONG.png",
-      "/images/ES2-300L-STRONG.png",
-      "/images/ES3-300L-STRONG.png",
-      "/images/ES4-300L-STRONG.png",
-      "/images/ES5-300L-STRONG.png",
+      publicImage("ES1-300L-STRONG.png"),
+      publicImage("ES2-300L-STRONG.png"),
+      publicImage("ES3-300L-STRONG.png"),
+      publicImage("ES4-300L-STRONG.png"),
+      publicImage("ES5-300L-STRONG.png"),
     ],
   },
   {
@@ -141,8 +143,8 @@ export const bottleSteamIronProducts = [
       ["SKU", "TRN-BSI-HAY9300L"],
     ],
     images: [
-      "/images/HAY1-9300L-GOLD.jpeg",
-      "/images/HAY2-9300L-GOLD.jpeg",
+      publicImage("HAY1-9300L-GOLD.jpeg"),
+      publicImage("HAY2-9300L-GOLD.jpeg"),
     ],
   },
   {
@@ -186,11 +188,11 @@ export const bottleSteamIronProducts = [
       ["SKU", "TRN-BSI-HAY9999PRO"],
     ],
     images: [
-      "/images/HAY1-9999-PRO.png",
-      "/images/HAY2-9999-PRO.png",
-      "/images/HAY3-9999-PRO.png",
-      "/images/HAY4-9999-PRO.png",
-      "/images/HAY5-9999-PRO.png",
+      publicImage("HAY1-9999-PRO.png"),
+      publicImage("HAY2-9999-PRO.png"),
+      publicImage("HAY3-9999-PRO.png"),
+      publicImage("HAY4-9999-PRO.png"),
+      publicImage("HAY5-9999-PRO.png"),
     ],
   },
   {
@@ -231,10 +233,10 @@ export const bottleSteamIronProducts = [
       ["SKU", "TRN-BSI-SIL2250"],
     ],
     images: [
-      "/images/SIL1-300L-TW.png",
-      "/images/SIL2-300L-TW.png",
-      "/images/SIL3-300L-TW.png",
-      "/images/SIL4-300L-TW.png",
+      publicImage("SIL1-300L-TW.png"),
+      publicImage("SIL2-300L-TW.png"),
+      publicImage("SIL3-300L-TW.png"),
+      publicImage("SIL4-300L-TW.png"),
     ],
   },
   {
@@ -273,11 +275,11 @@ export const bottleSteamIronProducts = [
       ["SKU", "TRN-BSI-SUMO4455"],
     ],
     images: [
-      "/images/SUMO1-4455-6L.png",
-      "/images/SUMO2-4455-6L.png",
-      "/images/SUMO3-4455-6L.png",
-      "/images/SUMO4-4455-6L.png",
-      "/images/SUMO5-4455-6L.png",
+      publicImage("SUMO1-4455-6L.png"),
+      publicImage("SUMO2-4455-6L.png"),
+      publicImage("SUMO3-4455-6L.png"),
+      publicImage("SUMO4-4455-6L.png"),
+      publicImage("SUMO5-4455-6L.png"),
     ],
   },
   {
@@ -315,11 +317,11 @@ export const bottleSteamIronProducts = [
       ["SKU", "TRN-BSI-SS300"],
     ],
     images: [
-      "/images/SS1-300-GRAVITY.png",
-      "/images/SS2-300-GRAVITY.png",
-      "/images/SS3-300-GRAVITY.png",
-      "/images/SS4-300-GRAVITY.png",
-      "/images/SS5-300-GRAVITY.png",
+      publicImage("SS1-300-GRAVITY.png"),
+      publicImage("SS2-300-GRAVITY.png"),
+      publicImage("SS3-300-GRAVITY.png"),
+      publicImage("SS4-300-GRAVITY.png"),
+      publicImage("SS5-300-GRAVITY.png"),
     ],
   },
 ];
@@ -335,8 +337,8 @@ export const teflonShoeProducts = [
     isNew: true,
     description: "Industrial grade teflon shoe for smooth ironing without fabric damage.",
     images: [
-      "/images/Hayabusa_teflon_shoe1.jpg",
-      "/images/Hayabusa_teflon_shoe2.png",
+      publicImage("Hayabusa_teflon_shoe1.jpg"),
+      publicImage("Hayabusa_teflon_shoe2.png"),
 
     ],
   },
@@ -351,7 +353,7 @@ export const teflonShoeProducts = [
     isNew: true,
     description: "Premium heat resistant teflon shoe for garment factories.",
     images: [
-      "/images/Hayabusa_teflon_shoe1.jpg",
+      publicImage("Hayabusa_teflon_shoe1.jpg"),
     ],
   },
 ];
