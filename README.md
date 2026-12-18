@@ -6,9 +6,11 @@
 
 A multi-page product catalogue website built with **React**. The project presents product categories and product detail pages for a business focused on sewing-machine components and industrial steam-iron equipment.
 
-## Demo status
+## Live demo
 
-No public deployment of this React repository has been verified yet. Use the local setup instructions below to run the project.
+[Open the deployed Tron Technologies app](https://chetan730366.github.io/tron-technologies/)
+
+The demo is published from this repository using GitHub Pages.
 
 ## Project overview
 
