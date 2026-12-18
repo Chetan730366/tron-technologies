@@ -100,7 +100,7 @@ export default function Home() {
                   playsInline
                   className="w-full h-full object-cover"
                 >
-                  <source src="/images/deepu.MP4" type="video/mp4" />
+                  <source src={`${import.meta.env.BASE_URL}images/deepu.MP4`} type="video/mp4" />
                 </video>
 
                 {/* Glow Overlay */}
@@ -173,7 +173,7 @@ export default function Home() {
       <section id="about" className="py-20">
         <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
 
-          <img src="/images/ceo.png" alt="Ashish - Tron Technologies" className="w-full h-auto rounded-xl shadow-lg" />
+          <img src={`${import.meta.env.BASE_URL}images/ceo.png`} alt="Ashish - Tron Technologies" className="w-full h-auto rounded-xl shadow-lg" />
 
           <motion.div
             initial={{ opacity: 0, x: 30 }}
