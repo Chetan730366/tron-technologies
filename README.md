@@ -1,5 +1,9 @@
 # Tron Technologies — Product Catalogue Website
 
+![Product image used in the catalogue](https://raw.githubusercontent.com/Chetan730366/tron-technologies/main/public/images/HAY1-9300L-GOLD.jpeg)
+
+> Product image from the catalogue assets (not a captured browser screenshot).
+
 A multi-page product catalogue website built with **React**. The project presents product categories and product detail pages for a business focused on sewing-machine components and industrial steam-iron equipment.
 
 ## Project overview
