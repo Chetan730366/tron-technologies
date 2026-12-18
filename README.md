@@ -6,6 +6,10 @@
 
 A multi-page product catalogue website built with **React**. The project presents product categories and product detail pages for a business focused on sewing-machine components and industrial steam-iron equipment.
 
+## Demo status
+
+No public deployment of this React repository has been verified yet. Use the local setup instructions below to run the project.
+
 ## Project overview
 
 The application uses client-side routing to organize the home page, company information, contact page, category listings and product detail views.
