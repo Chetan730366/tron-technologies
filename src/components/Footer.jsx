@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="tron-footer-grid">
         <div>
           <Link to="/" className="tron-footer-brand" aria-label="Tron Technologies">
-            <img src="/images/logo-tron.png" alt="Tron Technologies — Connecting Technology" className="tron-footer-brand-img" />
+            <img src={`${import.meta.env.BASE_URL}images/logo-tron.png`} alt="Tron Technologies — Connecting Technology" className="tron-footer-brand-img" />
           </Link>
           <p className="tron-footer-desc">
             Manufacturer of Teflon Shoe & Gravity Feed Industrial Bottle Iron
@@ -35,8 +35,8 @@ export default function Footer() {
           <h4 className="tron-footer-h4">Company</h4>
           <ul className="tron-footer-list">
             <li><Link to="/about">About Us</Link></li>
-            <li><a href="/#why">Why Choose Us</a></li>
-            <li><a href="/#testimonials">Testimonials</a></li>
+            <li><a href={`${import.meta.env.BASE_URL}#why`}>Why Choose Us</a></li>
+            <li><a href={`${import.meta.env.BASE_URL}#testimonials`}>Testimonials</a></li>
             <li><Link to="/contact">Contact</Link></li>
             <li><a href="#">Privacy Policy</a></li>
           </ul>
