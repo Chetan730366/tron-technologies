@@ -1,16 +1,64 @@
-# React + Vite
+# Tron Technologies — Product Catalogue Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-page product catalogue website built with **React**. The project presents product categories and product detail pages for a business focused on sewing-machine components and industrial steam-iron equipment.
 
-Currently, two official plugins are available:
+## Project overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application uses client-side routing to organize the home page, company information, contact page, category listings and product detail views.
 
-## React Compiler
+## Main features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Home page with a product-focused hero section.
+- Product category browsing.
+- Category-specific product listings.
+- Product detail routes.
+- About and contact pages.
+- Offer carousel and testimonial components.
+- Motion effects and icon-based interface elements.
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Vite
+- React Router DOM
+- Tailwind CSS
+- Framer Motion
+- Lucide React icons
+- JavaScript (ES modules)
+
+## Getting started
+
+1. Clone this repository.
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Build for production:
+
+   ```bash
+   npm run build
+   ```
+
+## Main routes
+
+- `/` — Home
+- `/about` — About
+- `/contact` — Contact
+- `/category/:id` — Product category
+- `/category/:categoryId/product/:productId` — Product details
+
+## Repository
+
+[View source code](https://github.com/Chetan730366/tron-technologies)
+
+---
+
+Developed by [Chetan Kumar](https://github.com/Chetan730366).
