@@ -12,7 +12,7 @@ import { MessageCircle } from "lucide-react";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
 
       <div className="min-h-screen flex flex-col bg-white text-slate-900 font-[system-ui,sans-serif]">
