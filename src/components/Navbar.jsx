@@ -31,7 +31,7 @@ export default function Navbar() {
       <div className="tron-mainbar">
         <div className="tron-mainbar-inner">
           <Link to="/" className="tron-logo" aria-label="Tron Technologies — Home">
-            <img src="/images/logo-tron.png" alt="Tron Technologies — Connecting Technology" className="tron-logo-img" />
+            <img src={`${import.meta.env.BASE_URL}images/logo-tron.png`} alt="Tron Technologies — Connecting Technology" className="tron-logo-img" />
           </Link>
 
           <nav className="tron-nav">
@@ -41,8 +41,8 @@ export default function Navbar() {
             <NavLink to="/about" className={({ isActive }) => (isActive ? "active" : "")}>
               About
             </NavLink>
-            <a href="/#why">Why Us</a>
-            <a href="/#testimonials">Reviews</a>
+            <a href={`${import.meta.env.BASE_URL}#why`}>Why Us</a>
+            <a href={`${import.meta.env.BASE_URL}#testimonials`}>Reviews</a>
             <NavLink to="/contact" className={({ isActive }) => (isActive ? "active" : "")}>
               Contact
             </NavLink>
@@ -69,8 +69,8 @@ export default function Navbar() {
           <div className="tron-mobile-menu">
             <NavLink to="/" end>Home</NavLink>
             <NavLink to="/about">About</NavLink>
-            <a href="/#why">Why Us</a>
-            <a href="/#testimonials">Reviews</a>
+            <a href={`${import.meta.env.BASE_URL}#why`}>Why Us</a>
+            <a href={`${import.meta.env.BASE_URL}#testimonials`}>Reviews</a>
             <NavLink to="/contact">Contact</NavLink>
             <a href="https://wa.me/918448773299" className="wa">WhatsApp Us</a>
           </div>
